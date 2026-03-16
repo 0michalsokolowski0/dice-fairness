@@ -1,0 +1,183 @@
+@import './styles/variables.css';
+@import './styles/animations.css';
+@import './styles/mobile.css';
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ========================
+   Typography
+   ======================== */
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  line-height: 1.25;
+  color: var(--color-text);
+}
+
+h1 { font-size: var(--text-4xl); margin-bottom: var(--space-4); }
+h2 { font-size: var(--text-3xl); margin-bottom: var(--space-3); }
+h3 { font-size: var(--text-2xl); margin-bottom: var(--space-2); }
+
+p {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  line-height: 1.75;
+  color: var(--color-text);
+  margin-bottom: var(--space-4);
+}
+
+/* ========================
+   Layout
+   ======================== */
+.app {
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+.hero {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: var(--space-24) var(--space-6) var(--space-16);
+  text-align: center;
+}
+
+.hero-subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-xl);
+  color: var(--color-text-muted);
+  margin-top: var(--space-4);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.divider {
+  max-width: var(--content-width);
+  margin: 0 auto var(--space-8);
+  border: none;
+  border-top: 1px solid var(--color-border);
+}
+
+/* ========================
+   Act headers
+   ======================== */
+.act-header {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.act-number {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.act-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+/* ========================
+   Interactive container
+   ======================== */
+.interactive-box {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: var(--space-8);
+  margin-top: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ========================
+   Conclusion comparison
+   ======================== */
+.method-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.method-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: var(--space-6) var(--space-4);
+  text-align: center;
+}
+
+.method-card-title {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  margin-bottom: var(--space-3);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+}
+
+.method-card p {
+  font-size: var(--text-sm);
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .method-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================
+   Footnote / caption
+   ======================== */
+.caption {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  text-align: center;
+  margin-top: var(--space-2);
+  font-style: italic;
+}
+
+/* ========================
+   Inline code
+   ======================== */
+code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  background: var(--color-surface-2);
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+}
+
+/* ========================
+   Scrollbar styling
+   ======================== */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 3px; }
